@@ -1,0 +1,16 @@
+# Secretos y datos personales: nunca al repositorio público
+.env
+.env.*
+*.key
+*.pem
+credentials*.json
+token*.json
+data/private/
+*.private.json
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
